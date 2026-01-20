@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="http://localhost:5000/api/upload-image" method="POST" enctype="multipart/form-data">
+        <label for="">Product Name:</label>
+        <input type ="text" placeholder="Enter product name" name="product_name" required />
+        <br/>
+        <br/>
+        <label for="">Product discription:</label>
+        <textarea name="product_description" placeholder="Enter the product discription" required ></textarea>
+        <br/>
+        <br/>
+        <label for="">Product price:</label>
+        <input type="number" placeholder="Enter the product price" name="product_price" required />
+        <br/>
+        <br/>
+        <label for="">Product image:</label>
+        <input type="file" name="image" required/>
+        <br/>
+        <br/>
+        <button type="submit">Add product</button>
+
+    </form>
+</body>
+</html>
